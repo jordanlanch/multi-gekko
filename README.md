@@ -1,5 +1,7 @@
 # multi-gekko
 
+> **Canonical remote**: `http://100.109.222.14:3005/jordan/multi-gekko.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). Historical origin: `github.com/jordanlanch/multi-gekko`.
+
 <b>multi-gekko</b> is a `NodeJS` app that aims to make easy configuring & generating multiple config files for <b>[gekko](https://github.com/askmike/gekko)</b> trading bot 
 ,monitor/trade in multiple currencies and multiple exchanges simultaneously.
 
